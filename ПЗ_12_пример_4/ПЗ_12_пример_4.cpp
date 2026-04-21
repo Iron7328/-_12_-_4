@@ -57,8 +57,10 @@ int main()
 {
     electroEngine a(2000, 3000, 70, 380);
     fireEngine b(3500, 2000, 65, 92);
+    electroEngine c(5000, 4000, 90, 380);
     a.print_info_eE();
     b.print_info_fE();
+    c.print_info_eE();
 }
 
 // Запуск программы: CTRL+F5 или меню "Отладка" > "Запуск без отладки"
